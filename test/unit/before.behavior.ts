@@ -1,4 +1,4 @@
-import { unitPunkMockFixtures, unitFixtureCompoundModel, unitFixtureDaiToken, unitFixtureForge,unitFixtureForge2nd, unitFixtureForge3rd, unitFixtureOwnableStorage, unitFixtureUniswapV2, unitFixtureUniswapFactoryV2, unitFixtureVariables, unitFixtureReferral, unitFixturePunkRewardPool, unitFixtureTreasury, unitFixtureOpTreasury, unitFixtureRecoveryFund } from "../shared/fixtures"
+import { unitPunkMockFixtures, unitFixtureAaveModel, unitFixtureCompoundModel, unitFixtureDaiToken, unitFixtureForge,unitFixtureForge2nd, unitFixtureForge3rd, unitFixtureOwnableStorage, unitFixtureUniswapV2, unitFixtureUniswapFactoryV2, unitFixtureVariables, unitFixtureReferral, unitFixturePunkRewardPool, unitFixtureTreasury, unitFixtureOpTreasury, unitFixtureRecoveryFund } from "../shared/fixtures"
 
 export function beforeBehavior(): void {
     before(async function() {
@@ -12,6 +12,7 @@ export function beforeBehavior(): void {
             compoundModel:await this.loadFixture(unitFixtureCompoundModel),
             compoundModel2:await this.loadFixture(unitFixtureCompoundModel),
             compoundModel3:await this.loadFixture(unitFixtureCompoundModel),
+            aaveModel:await this.loadFixture(unitFixtureAaveModel),
             uniswapV2Router:await this.loadFixture(unitFixtureUniswapV2),
             uniswapV2Factory:await this.loadFixture(unitFixtureUniswapFactoryV2),
             daiContract:await this.loadFixture(unitFixtureDaiToken),

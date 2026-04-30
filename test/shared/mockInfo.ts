@@ -5,6 +5,14 @@ export enum CompoundAddresses {
     cDai = "0x5d3a536E4D6DbD6114cc1Ead35777bAB948E3643"
 }
 
+export enum AaveAddresses {
+    LendingPool = "0x7d2768dE32b0b80b7a3454c06BdAc94A69DDc7A9",
+    IncentivesController = "0xd784927Ff2f95ba542BfC824c8a8a98F3495f6b5",
+    AAVE = "0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9",
+    stkAAVE = "0x4da27a545c0c5B758a6BA100e3a049001de870f5",
+    aDai = "0x028171bCA77440897B824Ca71D1c56caC55b68A3"
+}
+
 export enum UniswapAddresses {
     UniswapV2Router02 = "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D",
     UniswapFactoryV2 = "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f"
