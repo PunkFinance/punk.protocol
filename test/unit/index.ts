@@ -10,6 +10,7 @@ import { unitTestTreasury } from "./Treasury/Treasury"
 
 import { unitTestPunkRewardPool } from "./PunkRewardPool/PunkRewardPool"
 import { unitTestCompoundModel } from "./CompoundModel/CompoundModel"
+import { unitTestAaveModel } from "./AaveModel/AaveModel"
 
 import { unitTestRecoveryFund } from "./RecoveryFund/RecoveryFund"
 
@@ -38,6 +39,8 @@ baseContext("Unit Tests", async function() {
     unitTestPunkRewardPool();
 
     unitTestCompoundModel();
+
+    unitTestAaveModel();
 
     unitTestForge();
 

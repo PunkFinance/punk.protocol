@@ -81,6 +81,13 @@ export async function unitFixtureCompoundModel(): Promise<Contract> {
     return compoundModel
 }
 
+export async function unitFixtureAaveModel(): Promise<Contract> {
+    const AaveModel = await ethers.getContractFactory("AaveModel")
+    const aaveModel = await AaveModel.deploy()
+    await aaveModel.deployed()
+    return aaveModel
+}
+
 export async function unitFixtureUniswapV2(): Promise<Contract> {
     const IUniswapV2Router = await artifacts.readArtifact("IUniswapV2Router");
     const uniswapRouter = await ethers.getContractAt(IUniswapV2Router.abi, UniswapAddresses.UniswapV2Router02);
